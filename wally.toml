@@ -1,0 +1,9 @@
+[package]
+name = "alyachan000/ratelimiter"
+version = "1.0.0"
+description = "A self-contained, per-player rate limiter requiring 0 external dependencies to set up"
+license = "MIT"
+registry = "https://github.com/UpliftGames/wally-index"
+realm = "shared"
+repository = "https://github.com/alyachan000/ratelimiter"
+exclude = ["aftman.toml", "wally.exe"]

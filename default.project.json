@@ -1,0 +1,6 @@
+{
+  "name": "ratelimiter",
+  "tree": {
+    "$path": "src"
+  }
+}
